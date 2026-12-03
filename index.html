@@ -174,6 +174,24 @@
 
   .next{margin:44px 0 0; font-size:15px}
 
+  /* --- research question and selected work (portfolio pass) --- */
+  .rq { margin:6px 0 34px; padding:22px 24px; background:var(--accent-soft); border-radius:6px; max-width:46em }
+  .rq .kicker { display:block; font-size:11px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin-bottom:10px }
+  .rq .ask { font-family:"Spectral",Georgia,serif; font-weight:300; font-size:clamp(20px,3.2vw,26px); line-height:1.3; margin:0 0 12px; text-wrap:balance }
+  .rq .leads { margin:0; color:var(--ink-soft); font-size:15.5px }
+  .work { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin:0 0 8px }
+  .card { border:1px solid var(--line); border-radius:6px; padding:16px 18px; background:var(--raise) }
+  .card .level { display:block; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); margin-bottom:6px }
+  .card h3 { font-size:16px; font-weight:600; margin:0 0 6px; line-height:1.35 }
+  .card p { margin:0 0 6px; color:var(--ink-soft); font-size:14.5px }
+  .card .role { color:var(--ink) }
+  .card .more { font-size:13.5px; margin:8px 0 0 }
+  details.more-q { margin-top:6px }
+  details.more-q > summary { cursor:pointer; font-size:12px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:var(--ink-faint); padding:14px 0 9px; border-bottom:1px solid var(--line); list-style-position:inside }
+  details.more-q > summary:hover { color:var(--accent) }
+  details.more-q[open] > summary { margin-bottom:18px }
+  @media (max-width:640px) { .work { grid-template-columns:1fr } .rq { padding:18px 16px } }
+
   /* --- photos --- */
   .shot{margin:0; display:flex; flex-direction:column; justify-content:flex-start; align-self:start; padding:0; border:0; background:none; cursor:zoom-in; text-align:left; font:inherit; color:inherit; width:100%}
   .shot img{display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:4px; background:var(--line-soft); transition:opacity .15s}
@@ -271,6 +289,43 @@
   <!-- ===================== RESEARCH ===================== -->
   <section id="research" data-tab>
     <h1 class="tab-title">Research</h1>
+    <div class="rq">
+      <span class="kicker">The question I am working on</span>
+      <p class="ask">How do people read a situation and change course, why do some appear to shift effortlessly, and does that ability predict who benefits more from support during distress?</p>
+      <p class="leads">Ultimately, I hope to use these findings to support people waiting for a first appointment, with a wearable that learns each person's baseline and guides them to their first session.</p>
+    </div>
+
+    <h2>Selected work</h2>
+    <div class="work">
+      <div class="card">
+        <span class="level">Biological &middot; published 2026</span>
+        <h3>Oxytocin and vasopressin neurons in selectively bred silver foxes</h3>
+        <p><span class="jrnl">Journal of Comparative Neurology</span>, with the Hecht Lab.</p>
+        <p class="role">My part: I performed the stereological quantification and brought the cell-counting project to completion.</p>
+        <p class="more"><a href="https://doi.org/10.1002/cne.70232">Read the paper</a></p>
+      </div>
+      <div class="card">
+        <span class="level">Structural &middot; published 2025</span>
+        <h3>How state licensure law limits college students' access to psychiatric care</h3>
+        <p><span class="jrnl">Psychiatric Services</span>, with Rachel C. Conrad.</p>
+        <p class="role">My part: I refined the study design, ran it, and presented the findings to state medical boards and health policy groups.</p>
+        <p class="more"><a href="https://doi.org/10.1176/appi.ps.20240225">Read the paper</a> &middot; <a href="#publications">briefings</a></p>
+      </div>
+      <div class="card">
+        <span class="level">Measurement &middot; master's thesis, in progress</span>
+        <h3>Do distress measures mean the same thing across groups?</h3>
+        <p>A test of whether the K6, a six-item distress screener used in US national surveys, functions equivalently across racial and ethnic groups.</p>
+        <p class="role">My part: this is my own thesis project.</p>
+      </div>
+      <div class="card">
+        <span class="level">Language models &middot; in progress</span>
+        <h3>Can language models code ethnographic texts as well as people do?</h3>
+        <p>For a study of the cultural evolution of religious belief in the <a href="https://cultural-dynamics-lab.github.io/">Cultural Dynamics Lab</a>.</p>
+        <p class="role">My part: I am developing the LLM-assisted coding and validating it against human coders.</p>
+      </div>
+    </div>
+
+    <h2>Where I have trained</h2>
     <div class="research-head">
   <p class="tab-intro">My training so far spans four levels of the problem: culture, clinical phenomena, structure, and biology. A person who is misread in a clinic, or who never reaches one, is affected at all four, and I don't think the problem can be solved from any one level alone.</p>
       <button class="shot" type="button" data-full="images/cbs-neuroimaging.jpg" data-cap="Center for Brain Science Neuroimaging, Harvard" aria-label="Enlarge photo: Center for Brain Science Neuroimaging, Harvard"><img src="images/cbs-neuroimaging-sm.jpg" alt="Lekshmi at the Center for Brain Science Neuroimaging sign" loading="lazy" width="720" height="720"><span class="cap">Center for Brain Science Neuroimaging, Harvard</span></button>
@@ -325,7 +380,8 @@
       </div>
     </div>
 
-    <h2>Questions I keep returning to</h2>
+    <details class="more-q">
+      <summary>More questions I keep returning to</summary>
     <p class="tab-intro q-intro">Most of these began when a finding or a measure did not match what I have seen in my own life or in clinical work.</p>
 
     <div class="labs questions">
@@ -365,6 +421,7 @@
         </div>
       </div>
     </div>
+    </details>
 
     <h2>Teaching</h2>
     <div class="gallery three">
