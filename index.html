@@ -96,6 +96,7 @@
     border-radius:6px; object-fit:cover;
     border:1px solid var(--line); background:var(--line-soft);
   }
+  .masthead picture{display:block; flex:0 0 auto; line-height:0}
   .masthead .who{min-width:0}
   .name{font-family:"Spectral",Georgia,serif; font-weight:400; font-size:clamp(26px,4vw,32px); line-height:1.15; letter-spacing:-.01em; margin:0 0 6px}
   .role{font-size:14.5px; color:var(--ink-soft); margin:0; line-height:1.5}
@@ -258,7 +259,10 @@
   <section id="about" data-tab class="about-body">
 
     <div class="masthead">
-      <img src="portrait.jpg" alt="Lekshmi Radhakrishnan" width="800" height="911">
+      <picture>
+        <source media="(max-width:480px)" srcset="portrait.jpg" width="800" height="911">
+        <img src="portrait-close.jpg" alt="Lekshmi Radhakrishnan" width="800" height="911">
+      </picture>
       <div class="who">
         <h1 class="name">Lekshmi Radhakrishnan</h1>
         <p class="role">Research Assistant, Department of Psychology<br>ALM candidate in Psychology, Harvard University</p>
