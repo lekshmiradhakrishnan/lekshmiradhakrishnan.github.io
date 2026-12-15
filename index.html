@@ -201,7 +201,16 @@
   .shot .cap{display:block; font-size:12.5px; color:var(--ink-faint); margin-top:6px; line-height:1.4}
   .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:18px 14px; margin:22px 0 0; align-items:start}
   .gallery.three{grid-template-columns:repeat(3,1fr)}
-  .photos-title{margin-top:56px}
+  /* --- photography section: same colours as the rest of the site --- */
+  .photos-band{margin:96px 0 0; padding:70px 0 0; border-top:1px solid var(--line)}
+  .photos-head{position:relative; margin:0 0 42px}
+  .photos-head .kicker{display:block; font-size:11px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin-bottom:12px}
+  .photos-title{font-family:"Spectral",Georgia,serif; font-weight:300; font-size:clamp(38px,7.4vw,62px); line-height:1.05; letter-spacing:-.018em; text-transform:none; color:var(--ink); margin:0; padding:0; border:0}
+  .photos-band .gallery{position:relative; margin-top:0}
+  @media (max-width:640px){
+    .photos-band{margin-top:68px; padding-top:50px}
+    .photos-head{margin-bottom:30px}
+  }
   @media (max-width:640px){ .gallery, .gallery.three{grid-template-columns:repeat(2,1fr); gap:12px} }
 
   .research-head{display:grid; grid-template-columns:1fr 250px; gap:28px; align-items:start; margin:0 0 34px}
@@ -499,7 +508,11 @@
       <button class="shot" type="button" data-full="images/shanghai.jpg" data-cap="Shanghai, China" aria-label="Enlarge photo: Shanghai, China"><img src="images/shanghai-sm.jpg" alt="Lekshmi seated by a koi pond in a classical garden in Shanghai" loading="lazy"><span class="cap">Shanghai, China</span></button>
     </div>
 
-    <h2 class="photos-title">What we do not see</h2>
+    <div class="photos-band">
+    <div class="photos-head">
+      <span class="kicker">Photography</span>
+      <h2 class="photos-title">What we<br>do not see</h2>
+    </div>
     <div class="gallery three photos">
       <button class="shot" type="button" data-full="images/unseen-deer.jpg" aria-label="Enlarge photo"><img src="images/unseen-deer-sm.jpg" alt="A buck in velvet looking out through leaves and small yellow flowers" loading="lazy"></button>
       <button class="shot" type="button" data-full="images/unseen-web.jpg" aria-label="Enlarge photo"><img src="images/unseen-web-sm.jpg" alt="A large spider web lit from behind by sun through tall trees" loading="lazy"></button>
@@ -513,6 +526,7 @@
       <button class="shot" type="button" data-full="images/unseen-doe-fawn.jpg" aria-label="Enlarge photo"><img src="images/unseen-doe-fawn-sm.jpg" alt="A doe and fawn feeding in snowy undergrowth" loading="lazy"></button>
       <button class="shot" type="button" data-full="images/unseen-mushrooms.jpg" aria-label="Enlarge photo"><img src="images/unseen-mushrooms-sm.jpg" alt="Three tan mushrooms dotted with fallen petals under geranium leaves" loading="lazy"></button>
       <button class="shot" type="button" data-full="images/unseen-hawk.jpg" aria-label="Enlarge photo"><img src="images/unseen-hawk-sm.jpg" alt="A hawk sitting inside a cedar, half covered by branches" loading="lazy"></button>
+    </div>
     </div>
   </section>
 
