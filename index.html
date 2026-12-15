@@ -201,6 +201,8 @@
   .shot .cap{display:block; font-size:12.5px; color:var(--ink-faint); margin-top:6px; line-height:1.4}
   .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:18px 14px; margin:22px 0 0; align-items:start}
   .gallery.three{grid-template-columns:repeat(3,1fr)}
+  .gallery.photos .shot img{aspect-ratio:4/3}
+  .photos-title{margin-top:56px}
   @media (max-width:640px){ .gallery, .gallery.three{grid-template-columns:repeat(2,1fr); gap:12px} }
 
   .research-head{display:grid; grid-template-columns:1fr 250px; gap:28px; align-items:start; margin:0 0 34px}
@@ -296,7 +298,7 @@
     <div class="rq">
       <span class="kicker">The question I am working on</span>
       <p class="ask">How do people read a situation and change course, why do some appear to shift effortlessly, and does that ability predict who benefits more from support during distress?</p>
-      <p class="leads">Ultimately, I hope to use these findings to support people waiting for a first appointment, with a wearable that learns each person's baseline and guides them to their first session.</p>
+      <p class="leads">I want to build a scalable digital bridge for waitlisted patients using smartphones and smartwatches alongside ecological momentary assessment (EMA) and network analysis. Because most people waiting for care already carry a phone, it could reduce waitlist attrition, deliver just-in-time adaptive support, and give clinicians an idiographic baseline at the first session.</p>
     </div>
 
     <h2>Selected work</h2>
@@ -496,6 +498,19 @@
       <button class="shot" type="button" data-full="images/faro.jpg" data-cap="Faro, Portugal" aria-label="Enlarge photo: Faro, Portugal"><img src="images/faro-sm.jpg" alt="Lekshmi with her backpacks on a street in Faro" loading="lazy"><span class="cap">Faro, Portugal</span></button>
       <button class="shot" type="button" data-full="images/trail.jpg" data-cap="West Tiger Mountain, Washington" aria-label="Enlarge photo: West Tiger Mountain, Washington"><img src="images/trail-sm.jpg" alt="Lekshmi with a white dog on a rocky mountain overlook" loading="lazy"><span class="cap">West Tiger Mountain, Washington</span></button>
       <button class="shot" type="button" data-full="images/shanghai.jpg" data-cap="Shanghai, China" aria-label="Enlarge photo: Shanghai, China"><img src="images/shanghai-sm.jpg" alt="Lekshmi seated by a koi pond in a classical garden in Shanghai" loading="lazy"><span class="cap">Shanghai, China</span></button>
+    </div>
+
+    <h2 class="photos-title">What we do not see</h2>
+    <div class="gallery three photos">
+      <button class="shot" type="button" data-full="images/unseen-hawk.jpg" aria-label="Enlarge photo"><img src="images/unseen-hawk-sm.jpg" alt="A hawk sitting inside a cedar, half covered by branches" loading="lazy"></button>
+      <button class="shot" type="button" data-full="images/unseen-web.jpg" aria-label="Enlarge photo"><img src="images/unseen-web-sm.jpg" alt="A large spider web lit from behind by sun through tall trees" loading="lazy"></button>
+      <button class="shot" type="button" data-full="images/unseen-street-dog.jpg" aria-label="Enlarge photo"><img src="images/unseen-street-dog-sm.jpg" alt="A street dog curled up asleep against a concrete curb" loading="lazy"></button>
+      <button class="shot" type="button" data-full="images/unseen-hippo.jpg" aria-label="Enlarge photo"><img src="images/unseen-hippo-sm.jpg" alt="Brown river water with only a hippo's eyes, ears and nose above it" loading="lazy"></button>
+      <button class="shot" type="button" data-full="images/unseen-robin.jpg" aria-label="Enlarge photo"><img src="images/unseen-robin-sm.jpg" alt="A robin peeking over a deep snowbank among bare stems" loading="lazy"></button>
+      <button class="shot" type="button" data-full="images/unseen-buck.jpg" aria-label="Enlarge photo"><img src="images/unseen-buck-sm.jpg" alt="A buck in velvet standing under a clipped hedge" loading="lazy"></button>
+      <button class="shot" type="button" data-full="images/unseen-river-steps.jpg" aria-label="Enlarge photo"><img src="images/unseen-river-steps-sm.jpg" alt="Old stone steps running down between two walls into a river" loading="lazy"></button>
+      <button class="shot" type="button" data-full="images/unseen-mushrooms.jpg" aria-label="Enlarge photo"><img src="images/unseen-mushrooms-sm.jpg" alt="Three tan mushrooms dotted with fallen petals under geranium leaves" loading="lazy"></button>
+      <button class="shot" type="button" data-full="images/unseen-prairie-dog.jpg" aria-label="Enlarge photo"><img src="images/unseen-prairie-dog-sm.jpg" alt="A prairie dog standing at the mouth of its burrow" loading="lazy"></button>
     </div>
   </section>
 
